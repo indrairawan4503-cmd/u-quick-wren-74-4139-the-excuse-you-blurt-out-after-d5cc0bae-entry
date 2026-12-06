@@ -1,0 +1,1 @@
+Technically I didn't delete prod — I only promoted the empty database to prod. The rows are all still there, just in no particular order.
